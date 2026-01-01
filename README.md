@@ -25,9 +25,12 @@ Formación completa en programación, bases de datos, redes, sistemas operativos
 - 🎯 Design Thinking — Platzi (2020)
 - 🎯 Asynchronism with JavaScript — Platzi (2021)
 - 🎯 NDG Linux Unhatched — Cisco Networking Academy (2024)
-- 🎯 Oracle Database SQL — Oracle Academy (2025)
-- 🎯 AWS Cloud Architect Foundations — AWS Academy (En curso, 2025)
-- 🎯 SAP Technology Fundamentals — SAP Academy (En curso, 2025)
+- 🎯 Oracle Database Foundations — Universidad Tecnologica de Panamá (2025)
+- 🎯 Oracle Database Design — Universidad Tecnologica de Panamá (2025)
+- 🎯 Programming With SQL — Universidad Tecnologica de Panamá (2025)
+- 🎯 Oracle Database SQL — Oracle University (2025)
+- 🎯 AWS Cloud Architect Foundations — AWS Academy (2025)
+- 🎯 SAP Technology Fundamentals — SAP(coursera) (2025)
 
 ---
 
